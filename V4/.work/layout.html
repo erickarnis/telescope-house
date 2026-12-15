@@ -1,10 +1,27 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Virtuoso 150P · V4 movable observatory</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Telescope House · Virtuoso GTi 150P</title>
 <style>
 :root{color-scheme:light dark;--fg:var(--foreground,light-dark(#153638,#e3eee9));--hint:var(--muted-foreground,light-dark(#546866,#afc2c1));--rule:var(--border,light-dark(#cad5d2,#394944));--ink:var(--primary,light-dark(#125255,#8bcac0))}
 body{font:14px/1.45 var(--font-sans,system-ui);color:var(--fg);margin:0 auto;max-width:1080px}*{box-sizing:border-box}button{font:inherit;color:inherit;background:none;cursor:pointer;padding:6px 12px;border:0;border-radius:8px}button[aria-pressed=true]{background:var(--ink);color:var(--primary-foreground,light-dark(white,#132723))}#top:not([hidden]),.row{display:flex;align-items:center;gap:6px;justify-content:space-between;flex-wrap:wrap}#top{padding:8px 0 10px}#view{position:relative;overflow:hidden;background:radial-gradient(ellipse at 55% 36%,#fcfdf8,#dce6e4);border-radius:var(--radius,14px);height:clamp(282px,58vw,560px)}canvas,#static{width:100%;height:100%;object-fit:contain;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
 .sight{margin:7px 0 12px}.sight input{width:auto;margin:0 5px 0 0}.sight label{display:flex;align-items:center}.sight output{font-size:12px}#tip{font-size:12px;color:var(--hint);text-align:center;margin:8px 0 12px}.ranges,.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.facts{grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--rule);margin-top:12px;padding-top:12px;gap:9px;font-size:12px;color:var(--hint)}strong{display:block;font-size:clamp(15px,2.5vw,20px);color:var(--fg);font-weight:580;letter-spacing:-.03em}input{width:100%;margin:8px 0;accent-color:var(--ink)}output{font-variant-numeric:tabular-nums;color:var(--hint)}@media(max-width:480px){button{padding:6px 8px}body{font-size:13px}.ranges{gap:12px}.row{gap:1px;font-size:12px}.facts{font-size:11px}}
 </style>
-<body><div id="top"><div><button data-mode="split" aria-pressed="true">Split</button><button data-mode="base">Base</button><button data-mode="open" aria-pressed="false">Open</button><button data-mode="closed" aria-pressed="false">Closed</button><button data-mode="drive" aria-pressed="false">Drive</button><button data-mode="cut" aria-pressed="false">Frame</button></div><button id="home">Reset</button></div>
+<style>
+body{padding:0 clamp(12px,3vw,32px) 24px}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:22px 0 16px;border-bottom:1px solid var(--rule);margin-bottom:4px}
+h1{font-size:clamp(22px,4vw,29px);line-height:1.2;letter-spacing:-.04em;margin:0}
+header p{margin:5px 0 0;color:var(--hint);font-size:13px}
+nav,footer{font-size:13px}
+footer{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);color:var(--hint)}
+a{color:var(--ink);text-underline-offset:3px}
+</style>
+<body>
+<header>
+<div><h1>Telescope House</h1><p>Sky-Watcher Virtuoso GTi 150P · V4 design study</p></div>
+<nav><a href="https://github.com/erickarnis/telescope-house/blob/main/V4/Design.md">Design notes</a>
+<a href="https://github.com/erickarnis/telescope-house/blob/main/BUILD-LOG.md">Build log</a>
+<a href="https://github.com/erickarnis/telescope-house">GitHub</a></nav>
+</header>
+<div id="top"><div><button data-mode="split" aria-pressed="true">Split</button><button data-mode="base">Base</button><button data-mode="open" aria-pressed="false">Open</button><button data-mode="closed" aria-pressed="false">Closed</button><button data-mode="drive" aria-pressed="false">Drive</button><button data-mode="cut" aria-pressed="false">Frame</button></div><button id="home">Reset</button></div>
 <div id="view"><img id="static" src="STILL_DATA" alt="Separated enclosure and skid base"><canvas id="canvas" hidden aria-label="Rotatable model of the Virtuoso 150P enclosure"></canvas></div>
 <div id="tip">Drag to rotate · Scroll to zoom</div>
 <style>#lift p,#baseNotes{font-size:13px;color:var(--hint)}#lift p{margin:3px 0 10px}#top div{display:flex;flex-wrap:wrap}#top button{padding-inline:9px}@media(max-width:475px){#top button{padding:7px 5px;font-size:12px}} [hidden]{display:none!important}</style>
@@ -27,5 +44,9 @@ body{font:14px/1.45 var(--font-sans,system-ui);color:var(--fg);margin:0 auto;max
 <section id="budget"><b>V4 with removable anchoring · CAD</b>
 <div class="cost"><span>Donor parts</span><i style="width:59.69%"></i><b>$2,983</b></div>
 <div class="cost"><span>Planning cost</span><i></i><b>$4,998</b></div>
-<p>Estimates include ground preparation, an anchor allowance, HST and a 20% reserve. Transport, equipment hire and site engineering are extra.</p></section>
+<p>The motion is simulated. Weather sealing and automatic closure still need physical testing.</p><p>Estimates include ground preparation, an anchor allowance, HST and a 20% reserve. Transport, equipment hire and site engineering are extra.</p></section>
+<footer>
+<span>© 2026 Eric Karnis · <a href="https://github.com/erickarnis/telescope-house/blob/main/LICENSE.md">Licenses</a></span>
+<a href="https://github.com/erickarnis/telescope-house/issues/new">Share measurements or report a problem</a>
+</footer>
 <script id="shapes" type="application/json">MODEL_DATA</script><script>VIEWER_CODE</script></body></html>

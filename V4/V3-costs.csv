@@ -5,7 +5,7 @@ Frame,Light end faces,1,25,80,25,80,Eight 0.5 mm opaque facing sectors from offc
 Frame,Braced stand and independent pier,1,55,155,55,155,Reclaimed structural stock or new wood equivalent. Excludes site foundation.,
 Frame,"Coatings, fasteners, flashing, drainage and seals",1,135,180,135,180,"Includes flexible boot, gaskets and panel edge seals.",
 Motion,Pivot sets and sectors,2,55,85,110,170,Custom hubs made in shop. Hardware and bushings only.,
-Motion,Single donor gearmotor with reduction,1,75,175,75,175,Tested donor including adaptation. No rated motor selected.,
+Motion,Single donor gearmotor with reduction,1,75,175,75,175,Allowance for a used motor and adaptation. No motor selected or tested.,
 Motion,"Crosshead, guides, drum, lines and terminations",1,85,140,85,140,Includes guards and setup stock.,
 Motion,Spring return per leaf,4,40,65,160,260,Budget placeholder. Rated torque and packaging unverified.,
 Motion,Power-release coupling and passive damping,1,150,235,150,235,Requires load-rated components and independent arrest assessment.,

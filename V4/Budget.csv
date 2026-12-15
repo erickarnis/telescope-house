@@ -4,7 +4,7 @@ Frame,Curved skins and skirts,85.0,180.0,Two sheets or six usable 0.81 mm salvag
 Frame,Light end faces,25.0,80.0,Eight 0.5 mm opaque facing sectors from offcuts.
 Frame,"Coatings, fasteners, flashing, drainage and seals",135.0,180.0,"Includes flexible boot, gaskets and panel edge seals."
 Motion,Pivot sets and sectors,110.0,170.0,Custom hubs made in shop. Hardware and bushings only.
-Motion,Single donor gearmotor with reduction,75.0,175.0,Tested donor including adaptation. No rated motor selected.
+Motion,Single donor gearmotor with reduction,75.0,175.0,Allowance for a used motor and adaptation. No motor selected or tested.
 Motion,"Crosshead, guides, drum, lines and terminations",85.0,140.0,Includes guards and setup stock.
 Motion,Spring return per leaf,160.0,260.0,Budget placeholder. Rated torque and packaging unverified.
 Motion,Power-release coupling and passive damping,150.0,235.0,Requires load-rated components and independent arrest assessment.
