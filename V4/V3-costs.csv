@@ -1,0 +1,23 @@
+Category,Line,Qty,Donor unit CAD,Planning unit CAD,Donor CAD,Planning CAD,Assumption,Benchmark
+Frame,Sealed pan and rib stock,1,80,136,80,136,18 mm pan plus two nominal 10 mm rib sheets. Confirm actual thickness.,https://handleylumber.ca/collections/sheet-goods
+Frame,Curved skins and skirts,1,85,180,85,180,Two sheets or six usable 0.81 mm salvage blanks. Verify delivered cost.,https://millenniumalloys.ca/product/as052-5052-h32-aluminum-sheet-0-032in-x-4ft-x-8ft/
+Frame,Light end faces,1,25,80,25,80,Eight 0.5 mm opaque facing sectors from offcuts.,
+Frame,Braced stand and independent pier,1,55,155,55,155,Reclaimed structural stock or new wood equivalent. Excludes site foundation.,
+Frame,"Coatings, fasteners, flashing, drainage and seals",1,135,180,135,180,"Includes flexible boot, gaskets and panel edge seals.",
+Motion,Pivot sets and sectors,2,55,85,110,170,Custom hubs made in shop. Hardware and bushings only.,
+Motion,Single donor gearmotor with reduction,1,75,175,75,175,Tested donor including adaptation. No rated motor selected.,
+Motion,"Crosshead, guides, drum, lines and terminations",1,85,140,85,140,Includes guards and setup stock.,
+Motion,Spring return per leaf,4,40,65,160,260,Budget placeholder. Rated torque and packaging unverified.,
+Motion,Power-release coupling and passive damping,1,150,235,150,235,Requires load-rated components and independent arrest assessment.,
+Motion,"End sensing, travel checks, limits and isolation",1,85,125,85,125,Sense all four leaves individually.,
+Weather,Heated precipitation sensor,1,215,215,215,215,Allowance in CAD. Check actual currency and options.,https://www.ato.com/rain-and-snow-sensor
+Weather,"Snow and ice checks, second wetness input, wind and temperature",1,130,190,130,190,Roof and both sweep areas need independent checks.,
+Weather,Dew and frost control,1,55,90,55,90,"Dew heating, vent protection and temperature sensing.",
+Power and control,"Local controller, watchdog, switching and drive electronics",1,95,145,95,145,No cloud dependence for local protection.,
+Power and control,"Supply, new backup pack, charger and protection",1,165,220,165,220,Requires cold testing and measurement of duty cycle.,
+Power and control,"Cabinet, glands, wiring and connectors",1,60,105,60,105,Reuse a sound inspected cabinet.,
+Power and control,"Site computer, local network and remote reset",1,60,135,60,135,"Repurposed mini PC, mount bridge and switched power. Existing mains and Wi-Fi.",
+Totals,Parts,,,,1825,2936
+Totals,Ontario HST on parts,,,,237.25,381.68
+Totals,Reserve including tax,,,,412.45,663.54
+Totals,Budget,,,,2474.7,3981.22

@@ -1,0 +1,29 @@
+Group,Scope,Donor CAD,Planning CAD,Notes
+Frame,Sealed pan and rib stock,80.0,136.0,18 mm pan plus two nominal 10 mm rib sheets. Confirm actual thickness.
+Frame,Curved skins and skirts,85.0,180.0,Two sheets or six usable 0.81 mm salvage blanks. Verify delivered cost.
+Frame,Light end faces,25.0,80.0,Eight 0.5 mm opaque facing sectors from offcuts.
+Frame,"Coatings, fasteners, flashing, drainage and seals",135.0,180.0,"Includes flexible boot, gaskets and panel edge seals."
+Motion,Pivot sets and sectors,110.0,170.0,Custom hubs made in shop. Hardware and bushings only.
+Motion,Single donor gearmotor with reduction,75.0,175.0,Tested donor including adaptation. No rated motor selected.
+Motion,"Crosshead, guides, drum, lines and terminations",85.0,140.0,Includes guards and setup stock.
+Motion,Spring return per leaf,160.0,260.0,Budget placeholder. Rated torque and packaging unverified.
+Motion,Power-release coupling and passive damping,150.0,235.0,Requires load-rated components and independent arrest assessment.
+Motion,"End sensing, travel checks, limits and isolation",85.0,125.0,Sense all four leaves individually.
+Weather,Heated precipitation sensor,215.0,215.0,Allowance in CAD. Check actual currency and options.
+Weather,"Snow and ice checks, second wetness input, wind and temperature",130.0,190.0,Roof and both sweep areas need independent checks.
+Weather,Dew and frost control,55.0,90.0,"Dew heating, vent protection and temperature sensing."
+Power and control,"Local controller, watchdog, switching and drive electronics",95.0,145.0,No cloud dependence for local protection.
+Power and control,"Supply, new backup pack, charger and protection",165.0,220.0,Requires cold testing and measurement of duty cycle.
+Power and control,"Cabinet, glands, wiring and connectors",60.0,105.0,Reuse a sound inspected cabinet.
+Power and control,"Site computer, local network and remote reset",60.0,135.0,"Repurposed mini PC, mount bridge and switched power. Existing mains and Wi-Fi."
+Support,"Treated runners, cross sills, posts and braces",95,180,Stock allowance. Includes shared table support.
+Support,Base hardware and removable joints,70,155,"Brackets, corrosion protection and fasteners."
+Site,Reusable spreader pads and packing,50,120,No cast concrete.
+Site,Gravel and site preparation,40,100,Material allowance for a suitable site with good access.
+Site,Removable tie-down system,175,350,Placeholder only. Requires site-specific selection and verification.
+Totals,Support before tax,165,335
+Totals,Support with HST and 20% reserve,223.74,454.26
+Totals,Site before tax,265,570
+Totals,Site with HST and 20% reserve,359.34,772.92
+Totals,All before tax,2200.0,3686.0
+Totals,All with HST and 20% reserve,2983.2,4998.22

@@ -1,0 +1,5 @@
+*.step binary linguist-generated=true
+*.csv whitespace=cr-at-eol
+V4/Geometry.json -diff linguist-generated=true
+V4/Observatory.html -diff linguist-generated=true
+V4/.work/scene.bundle.js -diff linguist-generated=true

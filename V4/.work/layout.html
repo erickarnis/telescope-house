@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Virtuoso 150P · V4 movable observatory</title>
+<style>
+:root{color-scheme:light dark;--fg:var(--foreground,light-dark(#153638,#e3eee9));--hint:var(--muted-foreground,light-dark(#546866,#afc2c1));--rule:var(--border,light-dark(#cad5d2,#394944));--ink:var(--primary,light-dark(#125255,#8bcac0))}
+body{font:14px/1.45 var(--font-sans,system-ui);color:var(--fg);margin:0 auto;max-width:1080px}*{box-sizing:border-box}button{font:inherit;color:inherit;background:none;cursor:pointer;padding:6px 12px;border:0;border-radius:8px}button[aria-pressed=true]{background:var(--ink);color:var(--primary-foreground,light-dark(white,#132723))}#top:not([hidden]),.row{display:flex;align-items:center;gap:6px;justify-content:space-between;flex-wrap:wrap}#top{padding:8px 0 10px}#view{position:relative;overflow:hidden;background:radial-gradient(ellipse at 55% 36%,#fcfdf8,#dce6e4);border-radius:var(--radius,14px);height:clamp(282px,58vw,560px)}canvas,#static{width:100%;height:100%;object-fit:contain;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.sight{margin:7px 0 12px}.sight input{width:auto;margin:0 5px 0 0}.sight label{display:flex;align-items:center}.sight output{font-size:12px}#tip{font-size:12px;color:var(--hint);text-align:center;margin:8px 0 12px}.ranges,.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.facts{grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--rule);margin-top:12px;padding-top:12px;gap:9px;font-size:12px;color:var(--hint)}strong{display:block;font-size:clamp(15px,2.5vw,20px);color:var(--fg);font-weight:580;letter-spacing:-.03em}input{width:100%;margin:8px 0;accent-color:var(--ink)}output{font-variant-numeric:tabular-nums;color:var(--hint)}@media(max-width:480px){button{padding:6px 8px}body{font-size:13px}.ranges{gap:12px}.row{gap:1px;font-size:12px}.facts{font-size:11px}}
+</style>
+<body><div id="top"><div><button data-mode="split" aria-pressed="true">Split</button><button data-mode="base">Base</button><button data-mode="open" aria-pressed="false">Open</button><button data-mode="closed" aria-pressed="false">Closed</button><button data-mode="drive" aria-pressed="false">Drive</button><button data-mode="cut" aria-pressed="false">Frame</button></div><button id="home">Reset</button></div>
+<div id="view"><img id="static" src="STILL_DATA" alt="Separated enclosure and skid base"><canvas id="canvas" hidden aria-label="Rotatable model of the Virtuoso 150P enclosure"></canvas></div>
+<div id="tip">Drag to rotate · Scroll to zoom</div>
+<style>#lift p,#baseNotes{font-size:13px;color:var(--hint)}#lift p{margin:3px 0 10px}#top div{display:flex;flex-wrap:wrap}#top button{padding-inline:9px}@media(max-width:475px){#top button{padding:7px 5px;font-size:12px}} [hidden]{display:none!important}</style>
+<div id="lift"><label><span class="row"><b>Separation at the four bolted joints</b><output id="distance"></output></span><input type="range" id="gap" min="0" max="820" value="690" step="10"></label><p>Transport study with telescope removed. The drive extends below the joint and needs a separate shipping cradle.</p></div>
+<p id="baseNotes" hidden>The gold tabs mark possible tie-down points. Ground anchors are site-specific and omitted. The four removable pads bear on a prepared surface.</p>
+<div id="controls"><div class="ranges"><label><span class="row">Opening<output id="percent">100%</output></span><input id="swing" type="range" value="100" min="0" max="100"></label><label><span class="row">Elevation<output id="degree">24°</output></span><input id="alt" type="range" value="24" min="0" max="90"></label><label><span class="row">Azimuth<output id="bearing">0°</output></span><input id="az" type="range" value="0" min="0" max="360"></label></div>
+<div class="row sight"><label><input type="checkbox" id="ray">Show centre sightline</label><output id="status"></output></div></div>
+<style>
+#band{border-block:1px solid var(--rule);padding:10px 0;margin-top:8px}#band button{background:var(--secondary,light-dark(#e8f1ee,#223636));color:var(--fg);font-size:13px}
+#msg{font-size:12px;color:var(--hint);margin:6px 0 0}.meter{width:100%;height:6px;background:var(--secondary,#9994);border-radius:8px;overflow:hidden;margin:6px 0 9px}#extent{height:100%;background:var(--chart-2,#ce8d30)}
+#extra,.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#extra{font-size:12px;color:var(--hint)}
+#extra b{display:block;font-size:16px;color:var(--fg);font-weight:550}
+#view{height:clamp(316px,58vw,580px)}@media(max-width:420px){#top button{padding:6px 5px;font-size:12px}#band button{font-size:12px;padding:6px}#extra{font-size:11px}}</style>
+<section id="band"><div id="extra"><span>Outer panels<b id="outer"></b></span><span>Inner panels<b id="inner"></b></span><span>Crosshead travel<b id="travel"></b></span></div><div class="meter"><div id="extent"></div></div>
+<div class="row"><b id="state">Motion study</b><div><button id="power">Simulate outage</button> <button id="snow">Snow lockout</button></div></div><p id="msg">Both pairs start together. The smaller cable sectors turn twice as far.</p></section>
+<div class="facts"><div>Upper section<strong>≈ 99 kg</strong></div><div>Base with pads<strong>≈ 102 kg</strong></div><div>Assembled height<strong>2.06 m</strong></div></div>
+<style>
+#budget{margin:14px 0 6px;padding:10px 0 0;border-top:1px solid var(--rule)}.cost{display:grid;grid-template-columns:104px 1fr 62px;align-items:center;gap:8px;margin-top:9px}.cost i{display:block;background:var(--chart-2,#d99840);height:11px;border-radius:5px}.cost b{text-align:right}#budget p{font-size:12px;color:var(--hint);margin:7px 0}.cost:nth-child(3) i{background:var(--chart-1,#368686)}
+</style>
+<section id="budget"><b>V4 with removable anchoring · CAD</b>
+<div class="cost"><span>Donor parts</span><i style="width:59.69%"></i><b>$2,983</b></div>
+<div class="cost"><span>Planning cost</span><i></i><b>$4,998</b></div>
+<p>Estimates include ground preparation, an anchor allowance, HST and a 20% reserve. Transport, equipment hire and site engineering are extra.</p></section>
+<script id="shapes" type="application/json">MODEL_DATA</script><script>VIEWER_CODE</script></body></html>

@@ -1,0 +1,37 @@
+Section,Item,Estimate basis,kg
+Base,Skid,600 kg/m3,20.48
+Base,Cross sill,600 kg/m3,19.89
+Base,Leg,600 kg/m3,11.53
+Base,Side stay,600 kg/m3,2.45
+Base,End stay,600 kg/m3,1.16
+Base,Bearing plate,7850 kg/m3,5.72
+Base,Seat bolt,7850 kg/m3,0.23
+Base,Shoe,7850 kg/m3,6.15
+Base,Socket web,7850 kg/m3,4.19
+Base,Post bolt,7850 kg/m3,0.16
+Base,Splice,7850 kg/m3,2.31
+Base,Splice bolt,7850 kg/m3,0.14
+Base,Tie tab,7850 kg/m3,2.31
+Base,Tab bolt,7850 kg/m3,0.13
+Base,Seat clip,7850 kg/m3,5.09
+Base,Pad,900 kg/m3,10.5
+Base,Pack,900 kg/m3,5.72
+Pod,Base pan,550 kg/m3,14.58
+Pod,Cheek,550 kg/m3,2.56
+Pod,Apron,550 kg/m3,2.3
+Pod,Pivot support,550 kg/m3,0.55
+Pod,Plinth,550 kg/m3,0.87
+Pod,Table,550 kg/m3,4.16
+Pod,Bearer,550 kg/m3,8.46
+Pod,Tie,550 kg/m3,4.74
+Pod,Side bearer,550 kg/m3,1.1
+Pod,Table bearer,550 kg/m3,4.74
+Pod,Fixed skirt,2700 kg/m3,1.39
+Pod,Four moving panels,V3 CAD masses,14.37
+Base,Unmodelled fasteners and restraints,Allowance,4
+Pod,"Drive, clutch, lines and guides",Allowance,12
+Pod,"Return units, bearings and housings",Allowance,10
+Pod,"Weather cover, consumables, seals and hardware",Allowance,7
+Pod,"Controls, charger and backup pack",Allowance,10
+Base,Subtotal,,102.1
+Pod,Subtotal,,98.8

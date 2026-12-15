@@ -1,0 +1,57 @@
+Parts 309
+Open 1572.0 1392.0 1761.37
+Reimport OK 314
+Closed 1485.53 1392.0 2056.0
+Reimport OK 314
+Sled 1370.0 1370.0 890.0
+Reimport OK 88
+Pod 1485.53 1392.0 1514.0
+Reimport OK 200
+Moving panel radial and end clearances 27.330946985030323 27.19333074632891
+Swing span, ground gap, top of open leaves 1572.0 667.8890677084833 170.00000000000003
+Open aperture vertical margin 21.0
+Solid intersection checks passed 90
+Solid intersection checks passed 75
+Solid intersection checks passed 60
+Solid intersection checks passed 45
+Solid intersection checks passed 30
+Solid intersection checks passed 15
+Solid intersection checks passed 0
+Potential vertical split conflicts 0
+Lower assembly pairwise volume check passed
+Base 102.1 kg
+Pod 98.8 kg
+Estimated total 201.0 kg
+Support [165, 335] [223.74, 454.26]
+Site [265, 570] [359.34, 772.92]
+All [2200.0, 3686.0] [2983.2, 4998.22]
+Mass per leaf 3.77 3.41 total one side 7.18
+Peak gravity moment per leaf and per side 24.6589047492647 20.992157916272397 45.280321417751594
+Closed, mid and open moments [10.323106665948272, 19.629829595231712] [23.13454824029758, 20.98242528448176] [22.394085214855185, 19.14063693032831]
+Assumed constant returns [31, 27]
+Unassisted peak N 1747.5961691618336 Ideal bias surplus N 477.4038308381664 1218.0989268217936 Drum peak Nm 30.45247317054484
+Ideal spring energy J 139.80087308474577
+Comparable whole V2 mass, moment 10.893198478256553 63.19288933551324
+V3 reduction percent (mass, moment) 34.04278812745982 28.345859963227092
+4,0,0.25,0,0,1440,1440
+sky percent centre, any clipping 0 0
+Passed boot, normal cycle, 13 inhibit and closure events, cold, ice, obstruction and fault latch tests
+
+Viewer interactions (sightline output is hidden in Split and Base)
+Split 0% Blocked by tie
+Base 0% Blocked by end face
+Open 100% Centre clear
+Closed 0% Blocked by end face
+Drive 65% Centre clear
+Frame 34% Centre clear
+outage 0% Closed · simulated
+snow Snow lockout · simulated
+0° 99%
+0 Centre clear
+60 Centre clear
+90 Centre clear
+180 Centre clear
+300 Centre clear
+360 Centre clear
+gap 0 mm
+width 370
